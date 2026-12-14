@@ -1,4 +1,4 @@
-<a href="https://darshanpatoliya.web.app/"><img src="assets/hero.svg" width="100%" alt="Darshan Patoliya, Flutter and Android developer in Ahmedabad. Points of light form his portrait, then a shape for each of his five apps."></a>
+<a href="https://darshanpatoliya.web.app/"><img src="assets/portrait.svg" width="100%" alt="Darshan Patoliya, Flutter and Android developer in Ahmedabad. Points of light form his portrait, then a shape for each of his five apps."></a>
 
 I've built Android and Flutter apps for 5 years and helped release more than 15 of them. At LogicRays I work on apps like Tanishq. In my own time I design, build and publish the five apps below.
 
