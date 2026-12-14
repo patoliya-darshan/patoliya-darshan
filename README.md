@@ -2,7 +2,10 @@
 
 I've built Android and Flutter apps for 5 years and helped release more than 15 of them. At LogicRays I work on apps like Tanishq. In my own time I design, build and publish the five apps below.
 
-**[See my portfolio](https://darshanpatoliya.web.app/)** &nbsp; [CV](https://darshanpatoliya.web.app/Darshan-Patoliya-CV.pdf) &nbsp; [LinkedIn](https://www.linkedin.com/in/darshan-patoliya-a7573023a/) &nbsp; [Email](mailto:drpatoliyaa@gmail.com)
+<a href="https://darshanpatoliya.web.app/"><img src="assets/link-portfolio.svg" height="44" alt="See my portfolio"></a>
+<a href="https://darshanpatoliya.web.app/Darshan-Patoliya-CV.pdf"><img src="assets/link-cv.svg" height="44" alt="CV (PDF)"></a>
+<a href="https://www.linkedin.com/in/darshan-patoliya-a7573023a/"><img src="assets/link-linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="mailto:drpatoliyaa@gmail.com"><img src="assets/link-email.svg" height="44" alt="Email"></a>
 
 ## Five apps, all mine
 
@@ -20,10 +23,10 @@ I've built Android and Flutter apps for 5 years and helped release more than 15 
 
 ## Built with teams
 
-<a href="https://play.google.com/store/apps/details?id=com.titancompany.tanishqapp"><img src="assets/work-tanishq.svg" width="207" alt="Tanishq, 5M+ installs"></a>
-<a href="https://play.google.com/store/apps/details?id=com.talabat"><img src="assets/work-talabat.svg" width="207" alt="talabat, 50M+ installs"></a>
-<a href="https://play.google.com/store/apps/details?id=abctalkies.boxoffice.android"><img src="assets/work-abctalkies.svg" width="207" alt="ABC Talkies, 50K+ installs"></a>
-<a href="https://play.google.com/store/apps/details?id=com.nextqore"><img src="assets/work-nextqore.svg" width="207" alt="Nextqore, enterprise IoT"></a>
+<a href="https://play.google.com/store/apps/details?id=com.titancompany.tanishqapp"><img src="assets/team-tanishq.svg" width="207" alt="Tanishq, 5M+ installs"></a>
+<a href="https://play.google.com/store/apps/details?id=com.talabat"><img src="assets/team-talabat.svg" width="207" alt="talabat, 50M+ installs"></a>
+<a href="https://play.google.com/store/apps/details?id=abctalkies.boxoffice.android"><img src="assets/team-abctalkies.svg" width="207" alt="ABC Talkies, 50K+ installs"></a>
+<a href="https://play.google.com/store/apps/details?id=com.nextqore"><img src="assets/team-nextqore.svg" width="207" alt="Nextqore, enterprise IoT"></a>
 
 - **Tanishq:** Digi Gold with PAN verification, live prices from MCX gold rates, and Dream List
 - **talabat:** restaurant listings and menus, cart and payment, grocery shopping
